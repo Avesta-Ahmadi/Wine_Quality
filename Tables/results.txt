@@ -1,0 +1,66 @@
+Logistic Regression on red wine data:
+training accuracy of Logistic Regression with C=1:  0.753
+training precision of Logistic Regression with C=1:  0.724
+trainin recall of Logistic Regression with C=1:  0.771
+training F1 score of Logistic Regression with C=1:  0.746
+
+
+Investigating the effect of regularization parameter on the accuracy:
+training accuracy of Logistic Regression with regularization parameter of C=0.1:  0.750
+training accuracy of Logistic Regression with regularization parameter of C=0.5:  0.754
+training accuracy of Logistic Regression with regularization parameter of C=1.0:  0.753
+
+
+Training the logistic regression model on the whole training set of data with C=0.5:
+testing accuracy of Logistic Regression:  0.714
+testing precision of Logistic Regression:  0.669
+testing recall of Logistic Regression:  0.750
+testing F1 score of Logistic Regression:  0.707
+
+
+Random Forest Classification on red wine data:
+training accuracy of RandomForest with 500 trees and max depth of 8 and max_features of 7:  0.797
+training precision of RandomForest with 500 trees and max depth of 8 and max_features of 7:  0.781
+training recall of RandomForest with 500 trees and max depth of 8 and max_features of 7:  0.793
+training F1 score of RandomForest with 500 trees and max depth of 8 and max_features of 7:  0.787
+
+
+Investigatign the effect of hyperparameters on testing accuracy:
+training accuracy of RandomForest with 100 trees and max depth of 5:  0.767
+training accuracy of RandomForest with 100 trees and max depth of 7:  0.785
+training accuracy of RandomForest with 100 trees and max depth of 9:  0.796
+training accuracy of RandomForest with 500 trees and max depth of 5:  0.766
+training accuracy of RandomForest with 500 trees and max depth of 7:  0.790
+training accuracy of RandomForest with 500 trees and max depth of 9:  0.798
+training accuracy of RandomForest with 1000 trees and max depth of 5:  0.764
+training accuracy of RandomForest with 1000 trees and max depth of 7:  0.791
+training accuracy of RandomForest with 1000 trees and max depth of 9:  0.803
+
+
+
+Training a RF model on the whole training set of data with optimal hyperparameters:
+testing accuracy of RandomForest with 500 trees and max_depth of 9 and max features of 7:  0.783
+testing precision of RandomForest with 500 trees and max_depth of 9 and max features of 7:  0.750
+testing recall of RandomForest with 500 trees and max_depth of 9 and max features of 7:  0.793
+testing F1 score of RandomForest with 500 trees and max_depth of 9 and max features of 7:  0.771
+
+
+Support Vector Classifier on red wine data:
+training accuracy of SVC with C=1.0 and RBF kernel:  0.774
+training precision of SVC with C=1.0 and RBF kernel:  0.753
+training recall of SVC with C=1.0 and RBF kernel:  0.777
+training F1 score of SVC with C=1.0 and RBF kernel:  0.764
+
+
+Investigating the effect of regularization parameter on the performance:
+training accuracy of SVC with C=0.1 and RBF kernel:  0.754
+training accuracy of SVC with C=1.0 and RBF kernel:  0.774
+training accuracy of SVC with C=10 and RBF kernel:  0.782
+
+
+
+Retrain the SVC model on the whole training set with optimal parameters:
+testing accuracy of SVC with C=10 and RBF kernel:  0.697
+testing precision of SVC with C=10 and RBF kernel:  0.658
+testing recall of SVC with C=10 and RBF kernel:  0.714
+testing F1 score of SVC with C=10 and RBF kernel:  0.685
